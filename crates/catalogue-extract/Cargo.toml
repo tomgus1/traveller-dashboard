@@ -9,7 +9,7 @@ publish.workspace = true
 
 [dependencies]
 traveller-model = { path = "../traveller-model" }
-serde_json = "=1.0.154"
+serde_json = "=1.0.157"
 
 [lints]
 workspace = true

@@ -9,10 +9,10 @@ publish.workspace = true
 
 [dependencies]
 traveller-rules = { path = "../traveller-rules" }
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.230", features = ["derive"] }
 
 [dev-dependencies]
-serde_json = "=1.0.154"
+serde_json = "=1.0.157"
 
 [lints]
 workspace = true
